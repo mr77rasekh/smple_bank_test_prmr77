@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="src\SimpleBank.Domain\SimpleBank.Domain.csproj" />
+  <Project Path="src\SimpleBank.Infrastructure\SimpleBank.Infrastructure.csproj" />
+  <Project Path="src\SimpleBank.Api\SimpleBank.Api.csproj" />
+  <Project Path="src\SimpleBank.Tests\SimpleBank.Tests.csproj" />
+</Solution>
